@@ -1,36 +1,78 @@
-## Gabriel Inácio
 
-#### Desenvolvedor de software com aproximadamente 5 anos de experiência em desenvolvimento, integração e sustentação de
-aplicações corporativas. Atuação em backend com C#/.NET e Java/Java EE, construção de APIs REST e integração entre sistemas.
-Experiência complementar com Vue.js, bancos relacionais e NoSQL, mensageria e ambientes com Docker, Jenkins, Linux e GCP.
+# Gabriel Inácio
 
-##### Backend: .NET | C# | WebForms | Windows Forms | WebAPI | Java | Java EE | RabbitMQ | MySQL | MongoDB | Microsservices | RestFul API | Entity Framework | SignalIR | SQL Server | PostgreSQL | Docker
+**Software Developer | Backend | .NET & Java**
 
-##### Frontend: HTML | CSS | Javascript | Vuejs | Primefaces | Bootstrap
+Desenvolvedor de software com aproximadamente 5 anos de experiência em desenvolvimento, integração, modernização e sustentação de aplicações corporativas.
 
-##### Infra: AWS
+Graduado em Análise e Desenvolvimento de Sistemas pela FATEC Lins, com atuação em desenvolvimento backend utilizando C#/.NET e Java/Java EE, construção de APIs REST, integrações entre sistemas e bancos de dados relacionais e NoSQL.
 
-##### SO: Linux e Windows
-<div align="center">
-  <a href="https://github.com/GabrielInacio03">
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Inacio-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Inacio-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Inacio-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Inacio-Vue" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg">
-  <img align="center" alt="Inacio-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Inacio-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Inacio-php" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  
-<img align="right" alt="Inacio-pic" height="150" style="border-radius:50px;" src="https://avatars.githubusercontent.com/u/59851555?s=400&u=1fe0e96ef897c6407ca34d4d8a9eaef3326edc1e&v=4">
-</div>
-  
-  ##
- 
-<div> 
-  <a href="https://instagram.com/GabrielInacio03" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/gabriel-da-silva-in%C3%A1cio-a3ba881a8/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
+Experiência complementar em desenvolvimento frontend, mensageria, ambientes Linux, containers e processos de CI/CD.
 
+---
+
+## Tech Stack
+
+### Backend
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java EE](https://img.shields.io/badge/Java_EE-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
+
+### Frontend
+
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JSF](https://img.shields.io/badge/JSF-ED8B00?style=flat-square)
+![PrimeFaces](https://img.shields.io/badge/PrimeFaces-2563EB?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+### Databases
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+### DevOps, Cloud & Messaging
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## Current Focus
+
+- Arquitetura de software e microsserviços com .NET.
+- Desenvolvimento de APIs REST com Java e Spring Boot.
+- Clean Code, SOLID e Domain-Driven Design (DDD).
+- Testes unitários e de integração.
+- Mensageria e sistemas distribuídos.
+- Docker, Cloud Computing e CI/CD.
+
+---
+
+## Professional Interests
+
+- Backend Development
+- Software Architecture
+- Distributed Systems
+- System Integration
+- Cloud Computing
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](URL_DO_SEU_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contatoinaciomk@gmail.com)
